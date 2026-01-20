@@ -1,0 +1,4 @@
+20260118	17:43:02	c11d997a-7fd5-43bf-842c-113c82669168	Error: Not allowed by cors	GET	/	https://www.google.com
+20260118	17:43:32	fd353f05-2d83-4d15-96e6-a386f0bdb6f1	Error: Not allowed by cors	GET	/	https://prabeshlamichhane2004.com.np
+20260118	18:34:14	03d00765-3f58-4dca-87b0-c9efd251e9ae	Error: Cannot set headers after they are sent to the client	GET	/users	undefined
+20260118	19:42:43	38b73129-fae7-4d1f-bd40-2452bef88dca	Error: Cannot set headers after they are sent to the client	POST	/users	undefined
